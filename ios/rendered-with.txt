@@ -1,0 +1,3 @@
+xcode: Xcode 26.6 (17F113)
+runtime: iOS 26.5 (23F77)
+device: iPhone SE (3rd generation)

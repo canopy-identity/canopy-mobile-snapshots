@@ -1,0 +1,6 @@
+flutter: 3.50.1 (ae9b586f34)
+dart: 3.14.0
+engine: 4d35714800
+xcode: Xcode 26.6 (17F113)
+runtime: iOS 26.5 (23F77)
+device: iPhone SE (3rd generation)

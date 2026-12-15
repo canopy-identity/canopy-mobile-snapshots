@@ -1,0 +1,3 @@
+robolectric: 4.18.1 (native graphics, API level 36)
+roborazzi: 1.82.0
+device: 375x667 dp at 2x (xhdpi), portrait, en-rUS, UTC; taller where a state's content scrolls further

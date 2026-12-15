@@ -1,0 +1,22 @@
+{
+  "product_name": "Fernhill Outfitters",
+  "logo_url": "http://localhost:8180/branding-images/5bb382dd8f8ec5b8993471120f5dbdb89ea1ab1b9ba0e27f17dbbb07bc893faa-128x128.png",
+  "logo_kind": "icon",
+  "color_scheme": "light",
+  "primary_color": "#B4235A",
+  "text_color": "#1F1235",
+  "surface_color": "#FFF9F2",
+  "background_color": "#F1E7DA",
+  "primary_dark_color": "#E0789F",
+  "text_dark_color": "#F5E9F0",
+  "surface_dark_color": "#2A1B2E",
+  "background_dark_color": "#1A1020",
+  "corner_radius": "large",
+  "card_style": "flat",
+  "card_shadow": "strong",
+  "heading_font": "playfair-display",
+  "body_font": "work-sans",
+  "support_url": "https://fernhill.example/support",
+  "terms_url": "https://fernhill.example/terms",
+  "privacy_url": "https://fernhill.example/privacy"
+}
